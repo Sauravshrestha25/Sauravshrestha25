@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Saurav 👋</h1>
-<p align="center"><b>CTO @ WebX Nepal</b> · Full-stack developer · UI/UX designer · ML enthusiast</p>
+<p align="center">Full-stack developer · UI/UX designer · ML enthusiast</p>
 
-I lead a small team at **WebX Nepal**, building fast, design-led websites and web apps for brands in Nepal and abroad. I like work that sits where engineering meets design: scroll-driven storytelling, 3D on the web, and clean, maintainable frontends.
+I build fast, design-led websites and web apps for brands in Nepal and abroad. I like work that sits where engineering meets design: scroll-driven storytelling, 3D on the web, and clean, maintainable frontends.
 
 ### 🚀 Selected work
 - **Ashford Academy**: school website with a scroll-driven video hero (Next.js)
