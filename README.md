@@ -3,12 +3,6 @@
 
 I build fast, design-led websites and web apps for brands in Nepal and abroad. I like work that sits where engineering meets design: scroll-driven storytelling, 3D on the web, and clean, maintainable frontends.
 
-### 🚀 Selected work
-- **Ashford Academy**: school website with a scroll-driven video hero (Next.js)
-- **[Hex Healing Hub](https://github.com/Sauravshrestha25/hex-healing-hub)**: public website and admin dashboard in a single Next.js app
-- **[Autoparts Demo](https://github.com/Sauravshrestha25/autoparts-demo)**: e-commerce storefront concept for an auto-parts brand
-- **[Lifepath](https://github.com/Sauravshrestha25/Lifepath-frontend)**: official website of Lifepath
-
 ### 🛠 Tech I work with
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
